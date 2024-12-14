@@ -8,13 +8,6 @@ Fast Point API es un componente reutilizable diseñado para facilitar la creaci�
 - Generación automática de APIs CRUD dinámicas.
 - Compatibilidad con modelos personalizados para adaptarse a diferentes necesidades.
 
-## Estructura de la Wiki
-1. **[Roadmap](./Roadmap)**: Planificación del desarrollo, incluyendo versiones actuales y futuras.
-2. **Versiones**:
-   - **[Versión 1.0.0](./Versiones/V1.0.0)**: Detalles sobre las funcionalidades implementadas en la versión actual.
-   - Próximas versiones.
-3. **Ejemplos de uso**: Guías prácticas sobre cómo implementar el componente en proyectos.
-
 ---
 
 ## Recursos adicionales
