@@ -32,9 +32,7 @@ Fecha estimada de lanzamiento: Q2 2025
 
 **Funcionalidades planificadas:**
 - Soporte para múltiples bases de datos (MongoDB, PostgreSQL).
-- Integración de notificaciones en tiempo real.
-- Generación automática de documentación avanzada.
-
+- Mejoras en el manejo de errores y validaciones.
 ---
 
 ## Cómo colaborar
