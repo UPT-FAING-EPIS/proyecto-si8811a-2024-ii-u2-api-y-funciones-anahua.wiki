@@ -30,7 +30,7 @@ Fecha estimada de lanzamiento: Enero 2025
 Fecha estimada de lanzamiento: Q2 2025
 
 **Funcionalidades planificadas:**
-- Soporte para múltiples bases de datos (MongoDB, PostgreSQL).
+- Soporte para múltiples bases de datos (MongoDB, PostgreSQL u otro).
 - Mejoras en el manejo de errores y validaciones.
 ---
 
