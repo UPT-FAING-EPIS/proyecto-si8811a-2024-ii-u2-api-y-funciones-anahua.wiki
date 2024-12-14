@@ -22,8 +22,7 @@ Fecha estimada de lanzamiento: Enero 2025
 
 **Funcionalidades planificadas:**
 - Implementar autenticación básica para endpoints.
-- Validación avanzada de esquemas de datos.
-- Soporte para relaciones entre colecciones.
+- Mejor manejo de errores.
 
 ---
 
