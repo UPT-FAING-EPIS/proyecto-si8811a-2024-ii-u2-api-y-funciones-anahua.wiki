@@ -1,4 +1,4 @@
-# Bienvenido a la Wiki de Fast Point API
+# Bienvenido a Fast Point API
 
 ## Descripción del proyecto
 Fast Point API es un componente reutilizable diseñado para facilitar la creación de APIs utilizando **FastAPI** y **CouchDB**. Este paquete permite a los desarrolladores crear rápidamente endpoints CRUD dinámicos basados en modelos personalizados, proporcionando una solución eficiente para manejar colecciones en bases de datos.
